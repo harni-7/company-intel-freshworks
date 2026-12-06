@@ -5,7 +5,8 @@ It collects public data about **Freshworks Inc. (Nasdaq: FRSH)** using web scrap
 extracts and categorises it with AI, verifies every AI output against its source, stores it in a
 database, and presents it in an interactive website and dashboard.
 
-- **Live website:** _LIVE_URL_
+- **Live website:** https://harni-7.github.io/company-intel-freshworks/
+- **Source code:** https://github.com/harni-7/company-intel-freshworks
 - **Dataset:** [`data/processed/`](data/processed) (SQLite, CSV, Excel, JSON)
 - **Screenshots:** [`docs/screenshots/`](docs/screenshots)
 
