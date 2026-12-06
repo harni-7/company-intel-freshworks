@@ -11,6 +11,7 @@ Also runs cross-source consistency checks and a missing-information report.
 from __future__ import annotations
 
 import json
+import shutil
 import re
 import sqlite3
 from datetime import date, datetime, timezone
@@ -354,6 +355,9 @@ def run() -> dict:
         "data_quality": pd.DataFrame(issues),
         "sources": pd.DataFrame(sources),
     }
+    for name, cols in {"people": ["joined_year", "tenure_years"], "relationships": ["year"], "timeline": ["year"]}.items():
+        for c in cols:   # nullable integers, so years export as 2015 rather than 2015.0
+            tables[name][c] = tables[name][c].astype("Int64")
     PROCESSED.mkdir(parents=True, exist_ok=True)
     (PROCESSED / "csv").mkdir(exist_ok=True)
     db_path = PROCESSED / "freshworks_intel.db"
@@ -380,6 +384,16 @@ def run() -> dict:
     WEB_DATA.mkdir(parents=True, exist_ok=True)
     (WEB_DATA / "data.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
     (WEB_DATA / "data.js").write_text("window.FW_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    # downloadable copies of the dataset for the website's "Download" panel
+    dl = ROOT / "website" / "downloads"
+    shutil.rmtree(dl, ignore_errors=True)
+    shutil.copytree(PROCESSED / "csv", dl / "csv")
+    for f in ("freshworks_intel.xlsx", "freshworks_intel.db", "freshworks_intel.json"):
+        shutil.copy2(PROCESSED / f, dl / f)
+    # Power BI import set (same CSVs) so the powerbi/ folder can be copied to a Windows machine on its own
+    pbi = ROOT / "powerbi" / "data"
+    shutil.rmtree(pbi, ignore_errors=True)
+    shutil.copytree(PROCESSED / "csv", pbi)
 
     counts = {k: len(v) for k, v in tables.items()}
     print(f"[build] {counts}")

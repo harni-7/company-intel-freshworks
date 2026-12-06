@@ -1,19 +1,7 @@
 {
-  "started_at": "2026-12-06T09:19:08+00:00",
-  "offline": false,
+  "started_at": "2026-12-06T09:34:57+00:00",
+  "offline": true,
   "stages": [
-    {
-      "stage": "Scrape leadership page",
-      "seconds": 0.32
-    },
-    {
-      "stage": "Scrape about + contact pages",
-      "seconds": 2.22
-    },
-    {
-      "stage": "Public APIs (Wikipedia, Wikidata, SEC, Nominatim)",
-      "seconds": 83.01
-    },
     {
       "stage": "Clean + de-duplicate people",
       "seconds": 0.01
@@ -28,8 +16,8 @@
     },
     {
       "stage": "Build database + exports",
-      "seconds": 0.93
+      "seconds": 0.92
     }
   ],
-  "finished_at": "2026-12-06T09:20:35+00:00"
+  "finished_at": "2026-12-06T09:34:58+00:00"
 }

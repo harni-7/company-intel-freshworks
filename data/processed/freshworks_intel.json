@@ -33,7 +33,7 @@
   "latest_net_income_usd": 183723000,
   "ipo_prospectus_date": "2021-09-22",
   "office_count": 12,
-  "data_as_of": "2026-12-06T09:20:34+00:00"
+  "data_as_of": "2026-12-06T09:34:57+00:00"
  },
  "people": [
   {
@@ -49,8 +49,8 @@
    "is_executive": true,
    "is_board_member": true,
    "status": "Current (official page)",
-   "joined_year": 2022.0,
-   "tenure_years": 4.0,
+   "joined_year": 2022,
+   "tenure_years": 4,
    "linkedin_url": "https://www.linkedin.com/in/dennis-woodside-341302/",
    "photo_url": "https://dam.freshworks.com/m/a1b0249ce54ed08/webimage-Dennis_928_620.jpg",
    "summary": "Dennis Woodside is CEO and President of Freshworks, which he joined as President in 2022. He was previously COO of Dropbox and spent over 10 years at Google, including as CEO of Motorola Mobility.",
@@ -105,8 +105,8 @@
    "is_executive": true,
    "is_board_member": false,
    "status": "Current (official page)",
-   "joined_year": 2020.0,
-   "tenure_years": 6.0,
+   "joined_year": 2020,
+   "tenure_years": 6,
    "linkedin_url": "https://www.linkedin.com/in/tylersloat/",
    "photo_url": "https://dam.freshworks.com/m/4388258c64a80102/webimage-Tyler_928_620.jpg",
    "summary": "Tyler Sloat joined Freshworks as CFO in 2020, guided its 2021 Nasdaq IPO and became CFO and COO in 2024. He was previously CFO of Zuora for nearly a decade.",
@@ -133,8 +133,8 @@
    "is_executive": true,
    "is_board_member": false,
    "status": "Current (official page)",
-   "joined_year": 2025.0,
-   "tenure_years": 1.0,
+   "joined_year": 2025,
+   "tenure_years": 1,
    "linkedin_url": "https://www.linkedin.com/in/eortegon/",
    "photo_url": "https://dam.freshworks.com/asset/40be8386-1e39-4452-a6b4-34932f9fc5e0/thumbnail/webimage-enrique-ortegon-headshot",
    "summary": "Enrique Ortegon leads Freshworks' global go-to-market organization on an interim basis since November 2026, after joining in October 2025 as SVP and GM of Americas Field Sales. He previously held roles at DocuSign and Salesforce.",
@@ -189,8 +189,8 @@
    "is_executive": true,
    "is_board_member": false,
    "status": "Current (official page)",
-   "joined_year": 2024.0,
-   "tenure_years": 2.0,
+   "joined_year": 2024,
+   "tenure_years": 2,
    "linkedin_url": "https://www.linkedin.com/in/muraliswaminathan/",
    "photo_url": "https://dam.freshworks.com/m/6fce95a5ee959905/webimage-leadership-headshot-murali-1.jpg",
    "summary": "Murali Swaminathan joined Freshworks as CTO in September 2024 and leads its global engineering and architecture teams. He has over 30 years in software engineering, including leadership roles at ServiceNow, Recommind and CA Technologies.",
@@ -245,8 +245,8 @@
    "is_executive": true,
    "is_board_member": false,
    "status": "Current (official page)",
-   "joined_year": 2024.0,
-   "tenure_years": 2.0,
+   "joined_year": 2024,
+   "tenure_years": 2,
    "linkedin_url": "https://www.linkedin.com/in/alexglanz/",
    "photo_url": "https://dam.freshworks.com/asset/451fdcb2-659d-44ea-9fcb-4bf983c18e4f/thumbnail/webimage-Alex_v3",
    "summary": "Alex Glanz is Chief Strategy Officer, responsible for corporate strategy, corporate development and strategic partnerships since joining in 2024. He was previously EVP of Strategy and Corporate Development at Medallia.",
@@ -273,8 +273,8 @@
    "is_executive": true,
    "is_board_member": false,
    "status": "Current (official page)",
-   "joined_year": 2026.0,
-   "tenure_years": 0.0,
+   "joined_year": 2026,
+   "tenure_years": 0,
    "linkedin_url": "https://www.linkedin.com/in/rpmanning2/",
    "photo_url": "https://dam.freshworks.com/asset/0d25fab3-97fa-4f91-a8c7-b00c9160f4aa/thumbnail/webimage-Ryan_Manning_928x620",
    "summary": "Ryan Manning joined Freshworks in August 2026 as Chief Product and Technology Officer, leading global product and engineering. He was previously SVP and Chief Product Officer at BMC Helix.",
@@ -525,7 +525,7 @@
    "is_executive": false,
    "is_board_member": false,
    "status": "Not currently listed",
-   "joined_year": 2010.0,
+   "joined_year": 2010,
    "tenure_years": null,
    "linkedin_url": "https://www.linkedin.com/in/girish1/",
    "photo_url": "https://dam.freshworks.com/m/30e94fc1a7787b42/webimage-Girish_Modal_1000_1000.jpg",
@@ -553,7 +553,7 @@
    "is_executive": false,
    "is_board_member": false,
    "status": "Not currently listed",
-   "joined_year": 2023.0,
+   "joined_year": 2023,
    "tenure_years": null,
    "linkedin_url": null,
    "photo_url": "https://dam.freshworks.com/m/60cfd0a6a94e1682/webimage-Mika-Yamamoto_1000_1000.jpg",
@@ -581,7 +581,7 @@
    "is_executive": false,
    "is_board_member": false,
    "status": "Not currently listed",
-   "joined_year": 2024.0,
+   "joined_year": 2024,
    "tenure_years": null,
    "linkedin_url": "https://www.linkedin.com/in/ian-tickle-5a463a2/",
    "photo_url": "https://dam.freshworks.com/m/3ea2c58e3b68ae52/webimage-Ian_1000x1000-copy.jpg",
@@ -609,7 +609,7 @@
    "is_executive": false,
    "is_board_member": false,
    "status": "Not currently listed",
-   "joined_year": 2010.0,
+   "joined_year": 2010,
    "tenure_years": null,
    "linkedin_url": null,
    "photo_url": null,
@@ -2158,7 +2158,7 @@
    "target_id_node": "1click-io",
    "target_type": "Organisation",
    "relationship": "Acquired",
-   "year": 2015.0,
+   "year": 2015,
    "detail": null,
    "evidence_source": "wikipedia"
   },
@@ -2168,7 +2168,7 @@
    "target_id_node": "konotor",
    "target_type": "Organisation",
    "relationship": "Acquired",
-   "year": 2015.0,
+   "year": 2015,
    "detail": null,
    "evidence_source": "wikipedia"
   },
@@ -2178,7 +2178,7 @@
    "target_id_node": "frilp",
    "target_type": "Organisation",
    "relationship": "Acquired",
-   "year": 2015.0,
+   "year": 2015,
    "detail": null,
    "evidence_source": "wikipedia"
   },
@@ -2188,7 +2188,7 @@
    "target_id_node": "device42",
    "target_type": "Organisation",
    "relationship": "Acquired",
-   "year": 2024.0,
+   "year": 2024,
    "detail": "$230 million",
    "evidence_source": "wikipedia"
   },
@@ -2198,7 +2198,7 @@
    "target_id_node": "firehydrant",
    "target_type": "Organisation",
    "relationship": "Acquired",
-   "year": 2026.0,
+   "year": 2026,
    "detail": null,
    "evidence_source": "wikipedia"
   },
@@ -2278,7 +2278,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Executive",
-   "year": 2022.0,
+   "year": 2022,
    "detail": "Chief Executive Officer and President",
    "evidence_source": "fw_leadership"
   },
@@ -2308,7 +2308,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Executive",
-   "year": 2020.0,
+   "year": 2020,
    "detail": "Chief Financial Officer and Chief Operating Officer",
    "evidence_source": "fw_leadership"
   },
@@ -2318,7 +2318,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Executive",
-   "year": 2025.0,
+   "year": 2025,
    "detail": "Interim Global Revenue Officer",
    "evidence_source": "fw_leadership"
   },
@@ -2338,7 +2338,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Executive",
-   "year": 2024.0,
+   "year": 2024,
    "detail": "Chief Technology Officer",
    "evidence_source": "fw_leadership"
   },
@@ -2358,7 +2358,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Executive",
-   "year": 2024.0,
+   "year": 2024,
    "detail": "Chief Strategy Officer",
    "evidence_source": "fw_leadership"
   },
@@ -2368,7 +2368,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Executive",
-   "year": 2026.0,
+   "year": 2026,
    "detail": "Chief Product and Technology Officer",
    "evidence_source": "fw_leadership"
   },
@@ -2458,7 +2458,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Founded",
-   "year": 2010.0,
+   "year": 2010,
    "detail": null,
    "evidence_source": "wikipedia"
   },
@@ -2468,7 +2468,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Former / unlisted",
-   "year": 2023.0,
+   "year": 2023,
    "detail": "Chief Integrated Customer Growth Officer",
    "evidence_source": "fw_leadership"
   },
@@ -2478,7 +2478,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Former / unlisted",
-   "year": 2024.0,
+   "year": 2024,
    "detail": "Chief Revenue Officer",
    "evidence_source": "fw_leadership"
   },
@@ -2488,7 +2488,7 @@
    "target_id_node": "freshworks",
    "target_type": "Company",
    "relationship": "Founded",
-   "year": 2010.0,
+   "year": 2010,
    "detail": null,
    "evidence_source": "wikipedia"
   },
@@ -3802,5 +3802,5 @@
    }
   }
  },
- "generated_at": "2026-12-06T09:20:34+00:00"
+ "generated_at": "2026-12-06T09:34:57+00:00"
 }
