@@ -17,12 +17,14 @@ Save the report as **`powerbi/Freshworks_Company_Intelligence.pbix`**, then expo
 
 ## 1. Load the data (10 min)
 
-1. **Home → Get data → Text/CSV** and load these files from `data/`:
+1. **Recommended: Home → Get data → Excel workbook** → `freshworks_intel.xlsx` (in the ZIP's
+   `dataset/` folder, or `data/processed/` in the repo). In the Navigator, tick these sheets:
    `people`, `person_experience`, `person_education`, `offices`, `products`, `financials`,
-   `relationships`, `organisations`, `timeline`, `data_quality`, `company`, `kpis`.
-   Faster option: **Get data → Folder** → pick `data/` → **Combine & Transform**. Then split the files
-   into separate queries, or just load them one by one, which is simpler.
-2. In **Power Query** (Transform data), set these types:
+   `relationships`, `organisations`, `timeline`, `data_quality`, `company`, `kpis`, `sources` → **Transform Data**.
+   The column types (numbers, True/False) already come through correctly from Excel.
+   *(CSV alternative: the files in `data/` work too, but 6 bios in `people.csv` contain line breaks. In
+   the CSV dialog set **Line breaks → Ignore quoted line breaks**, then check that `people` has 21 rows.)*
+2. In **Power Query**, check the column types (Excel usually gets them right; fix any that show as text):
    | Table | Column | Type |
    |---|---|---|
    | people | joined_year, tenure_years, seniority_tier, data_completeness_pct | Whole number |
