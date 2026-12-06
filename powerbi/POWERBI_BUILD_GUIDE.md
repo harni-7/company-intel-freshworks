@@ -116,6 +116,8 @@ Revenue CAGR **30.2%**, Gross Margin FY2025 **85.0%**.
 
 ## 5. Report pages (40–60 min)
 
+Picture of each finished page, with every visual labelled with its type and fields: `reference/page1_overview.png` … `reference/page6_data_quality.png`.
+
 Keep one row of slicers at the top of each page and a title text box at the top-left.
 
 ### Page 1 — Company Overview
@@ -136,7 +138,8 @@ Keep one row of slicers at the top of each page and a title text box at the top-
 - Optional **image** column: set people[photo_url] **Data category = Image URL** and use a *Table* to show headshots
 
 ### Page 3 — Network & Talent
-- **Clustered bar**: person_experience[organisation] × Shared Org People, with a **Top N = 8** filter by Shared Org People
+- **Clustered bar**: person_experience[organisation] × Shared Org People. In **Filters on this visual**, filter on
+  **Shared Org People → Show items when the value is greater than or equal to 2** (don't use Top N: ties at 1 would show dozens of bars)
 - **Table**: relationships[relationship], source_id_node, target_id_node, year, evidence_source, with a slicer on relationship
 - **Donut** (or bar): organisations[org_type] × Count
 - **Decomposition tree** (great talking point): Analyse = Count of person_experience, explain by organisation → person_id
