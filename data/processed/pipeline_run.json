@@ -1,0 +1,35 @@
+{
+  "started_at": "2026-12-06T09:19:08+00:00",
+  "offline": false,
+  "stages": [
+    {
+      "stage": "Scrape leadership page",
+      "seconds": 0.32
+    },
+    {
+      "stage": "Scrape about + contact pages",
+      "seconds": 2.22
+    },
+    {
+      "stage": "Public APIs (Wikipedia, Wikidata, SEC, Nominatim)",
+      "seconds": 83.01
+    },
+    {
+      "stage": "Clean + de-duplicate people",
+      "seconds": 0.01
+    },
+    {
+      "stage": "AI extraction (Claude)",
+      "seconds": 0.05
+    },
+    {
+      "stage": "Verify AI output against sources",
+      "seconds": 0.02
+    },
+    {
+      "stage": "Build database + exports",
+      "seconds": 0.93
+    }
+  ],
+  "finished_at": "2026-12-06T09:20:35+00:00"
+}
