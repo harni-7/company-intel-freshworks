@@ -390,10 +390,6 @@ def run() -> dict:
     shutil.copytree(PROCESSED / "csv", dl / "csv")
     for f in ("freshworks_intel.xlsx", "freshworks_intel.db", "freshworks_intel.json"):
         shutil.copy2(PROCESSED / f, dl / f)
-    # Power BI import set (same CSVs) so the powerbi/ folder can be copied to a Windows machine on its own
-    pbi = ROOT / "powerbi" / "data"
-    shutil.rmtree(pbi, ignore_errors=True)
-    shutil.copytree(PROCESSED / "csv", pbi)
 
     counts = {k: len(v) for k, v in tables.items()}
     print(f"[build] {counts}")

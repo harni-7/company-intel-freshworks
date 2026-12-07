@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 submission/*.zip
+submission/
+scripts/make_submission.py
