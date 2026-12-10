@@ -487,6 +487,37 @@
   $("#menuBtn").addEventListener("click", () => { const open = $("#nav").classList.toggle("open"); $("#menuBtn").setAttribute("aria-expanded", open); });
   links.forEach((a) => a.addEventListener("click", () => $("#nav").classList.remove("open")));
 
+  // ================================================================== ORG CHART
+  function renderOrg() {
+    const oc = D.org_chart;
+    if (!oc) return;
+    const rows = [];
+    oc.tiers.forEach((t) => {
+      rows.push(`<tr><th colspan="5" class="org-tier">${esc(t.tier)} <span class="muted small">· ${t.count} listed</span></th></tr>`);
+      if (!t.members.length) {
+        rows.push(`<tr><td></td><td colspan="4" class="muted small">${esc(t.note)}</td></tr>`);
+        return;
+      }
+      t.members.forEach((m) => {
+        const name = m.kind === "person"
+          ? `<button class="link-btn" data-person="${esc(m.id)}">${esc(m.name)}</button>`
+          : esc(m.name);
+        const li = m.linkedin_url
+          ? `<a href="${esc(m.linkedin_url)}" target="_blank" rel="noopener">LinkedIn ↗</a>`
+          : `<span class="muted small">not published</span>`;
+        const src = m.source_url ? `<a href="${esc(m.source_url)}" target="_blank" rel="noopener">source ↗</a>` : "";
+        rows.push(`<tr><td class="muted small">${esc(m.sub || t.tier)}</td><td>${name}</td><td>${esc(m.designation)}</td><td>${li}</td><td>${src}</td></tr>`);
+      });
+    });
+    $("#orgBody").innerHTML = rows.join("");
+    $("#orgBody").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-person]");
+      if (b) openProfile(b.dataset.person);
+    });
+    $("#orgNote").textContent = oc.note;
+  }
+  renderOrg();
+
   // deep links: #person/<person_id> opens that profile (shareable)
   const openFromHash = () => { const m = location.hash.match(/^#person\/([\w-]+)$/); if (m && byId[m[1]]) openProfile(m[1]); };
   window.addEventListener("hashchange", openFromHash);

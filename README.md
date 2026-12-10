@@ -13,6 +13,11 @@ on a dashboard website. I picked **Freshworks** (Nasdaq: FRSH).
 - Company overview: profile, quick facts, headline numbers and products
 - Leadership: all executives and board members with photos, titles and LinkedIn links. You can search,
   filter and click on anyone to see their background, education and other board seats.
+- Org chart: Chairman → CEO → Directors → Stakeholders → Project Manager → Manager → TL → Senior → Junior.
+  Every name links to its source. Only one Chairman and one CEO are shown. Roxanne Austin has been Chairperson
+  since December 2025, and Girish Mathrubootham has stepped down. The lower tiers are empty because I could not
+  find public, verifiable names for them, and I did not guess any. Adding a name means putting it in
+  `processing/add_org_chart.py` with a source URL; the script has no lower-tier input yet.
 - Charts on the leadership team (roles, joining years, education, companies they worked at before)
 - A network graph connecting people, investors, acquisitions and companies they share
 - A map of the 12 offices

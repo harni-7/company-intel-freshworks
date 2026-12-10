@@ -24,6 +24,7 @@
   <nav class="nav" id="nav" aria-label="Sections">
     <a href="#overview">Overview</a>
     <a href="#leadership">Leadership</a>
+    <a href="#org">Org chart</a>
     <a href="#analytics">Analytics</a>
     <a href="#network">Network</a>
     <a href="#locations">Locations</a>
@@ -100,6 +101,25 @@
 
   <div id="tiers"></div>
   <p class="empty" id="peopleEmpty" hidden>No one matches these filters.</p>
+</section>
+
+<!-- ============================================================ ORG CHART -->
+<section id="org" class="section">
+  <div class="section-head">
+    <div>
+      <h2>Org chart</h2>
+      <p class="muted">Chairman → CEO → Directors → Stakeholders → Project Manager → Manager → TL → Senior employees → Junior employees. Every name links to its source and, where published, its LinkedIn profile.</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="table-wrap">
+      <table class="tbl org-table">
+        <thead><tr><th>Group</th><th>Name</th><th>Designation</th><th>LinkedIn</th><th>Source</th></tr></thead>
+        <tbody id="orgBody"></tbody>
+      </table>
+    </div>
+  </div>
+  <p class="muted small" id="orgNote"></p>
 </section>
 
 <!-- ============================================================ ANALYTICS -->

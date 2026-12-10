@@ -191,6 +191,9 @@ main { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
 .tbl th { text-align: left; color: var(--muted); font-weight: 600; padding: 8px 10px; border-bottom: 1px solid var(--border-strong);
   position: sticky; top: 0; background: var(--surface); font-size: 12px; }
 .tbl td { padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; font-variant-numeric: tabular-nums; }
+.org-table .org-tier { background: rgba(255,255,255,0.05); color: var(--text); font-size: 13px; padding: 10px; }
+.org-table td:first-child { width: 22%; }
+.link-btn { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
 .sev { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 1px 7px; white-space: nowrap; }
 .sev-High { background: rgba(220, 60, 61, .16); color: #fca5a5; }
 .sev-Medium { background: rgba(241, 138, 89, .16); color: #fdba74; }
